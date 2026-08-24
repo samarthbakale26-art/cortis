@@ -21,7 +21,7 @@ export function AboutView({ onNavigate }: AboutViewProps) {
     },
     {
       title: '4. Editorial, Not Commercial',
-      desc: 'Folio treats books as living cultural works to be explored and cherished, never as commoditized checkout carts.'
+      desc: 'Cortis treats books as living cultural works to be explored and cherished, never as commoditized checkout carts.'
     },
     {
       title: '5. Personal Bookshelf',
@@ -45,7 +45,7 @@ export function AboutView({ onNavigate }: AboutViewProps) {
           <BookOpen className="w-6 h-6" />
         </div>
         <span className="text-xs font-bold uppercase tracking-widest text-[#8B3A2B]">
-          The Folio Philosophy
+          The Cortis Philosophy
         </span>
         <h1 className="font-display-editorial text-3xl sm:text-5xl font-bold text-[#1F1C18] tracking-tight">
           A library that travels with you.
@@ -58,17 +58,17 @@ export function AboutView({ onNavigate }: AboutViewProps) {
       {/* Vision Card */}
       <div className="bg-[#FAF8F5] border border-[#E8E1D5] rounded-3xl p-6 sm:p-10 space-y-6">
         <h2 className="font-display-editorial text-2xl font-bold text-[#1F1C18]">
-          Why Folio Exists
+          Why Cortis Exists
         </h2>
         <div className="space-y-4 text-sm sm:text-base text-[#474137] leading-relaxed font-serif-book">
           <p>
             In a digital world dominated by noisy social feeds, intrusive banner ads, and aggressive storefront checkouts, the serene pleasure of uninterrupted reading has become rare.
           </p>
           <p>
-            Folio was conceived to restore the timeless atmosphere of a physical library to the digital screen. Here, there are no shopping carts, no checkout gates, and no flash discounts. Instead, you enter a calm sanctuary dedicated purely to words, thought, and discovery.
+            Cortis was conceived to restore the timeless atmosphere of a physical library to the digital screen. Here, there are no shopping carts, no checkout gates, and no flash discounts. Instead, you enter a calm sanctuary dedicated purely to words, thought, and discovery.
           </p>
           <p>
-            Crucially, Folio recognizes that true mobility requires offline resilience. By integrating local cache storage directly into your browser, your entire bookshelf travels with you on morning commutes, remote trains, and transcontinental flights.
+            Crucially, Cortis recognizes that true mobility requires offline resilience. By integrating local cache storage directly into your browser, your entire bookshelf travels with you on morning commutes, remote trains, and transcontinental flights.
           </p>
         </div>
       </div>
@@ -102,7 +102,7 @@ export function AboutView({ onNavigate }: AboutViewProps) {
           Public Domain & Open Culture
         </h3>
         <p className="text-xs sm:text-sm text-[#5E574D] leading-relaxed">
-          Folio strictly respects copyright law. All titles hosted within this digital library demonstration are in the public domain or openly licensed for free digital dissemination. We do not circumvent DRM or host unauthorized content.
+          Cortis strictly respects copyright law. All titles hosted within this digital library demonstration are in the public domain or openly licensed for free digital dissemination. We do not circumvent DRM or host unauthorized content.
         </p>
       </div>
 

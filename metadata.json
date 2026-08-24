@@ -1,5 +1,5 @@
 {
-  "name": "Folio Digital Library",
+  "name": "Cortis Digital Library",
   "description": "A calm, editorial digital e-book library and offline reader to discover, read, highlight, bookmark, and download books for offline reading anywhere.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -83,7 +83,7 @@ export function Navbar({ currentView, onNavigate, onOpenSearch, isOffline }: Nav
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-display-editorial text-2xl font-bold tracking-tight text-[#1F1C18]">
-                  FOLIO
+                  CORTIS
                 </span>
                 {isOffline && (
                   <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-semibold bg-amber-100 text-amber-900 border border-amber-300">

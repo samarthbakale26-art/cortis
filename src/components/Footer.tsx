@@ -21,7 +21,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 <BookOpen className="w-5 h-5" />
               </div>
               <span className="font-display-editorial text-2xl font-bold tracking-tight text-white">
-                FOLIO
+                CORTIS
               </span>
             </div>
             <p className="text-sm text-[#ABA295] leading-relaxed max-w-md">
@@ -92,7 +92,7 @@ export function Footer({ onNavigate }: FooterProps) {
 
             <div>
               <h4 className="text-xs font-bold tracking-widest uppercase text-white/90 mb-4">
-                About Folio
+                About Cortis
               </h4>
               <ul className="space-y-2.5 text-xs text-[#ABA295]">
                 <li>
@@ -117,7 +117,7 @@ export function Footer({ onNavigate }: FooterProps) {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#827A6E]">
-          <p>© {new Date().getFullYear()} Folio Digital Library. Discover. Read. Save. Read Anywhere.</p>
+          <p>© {new Date().getFullYear()} Cortis Digital Library. Discover. Read. Save. Read Anywhere.</p>
           <div className="flex items-center gap-4">
             <button
               onClick={scrollToTop}
