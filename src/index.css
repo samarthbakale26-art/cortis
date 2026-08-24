@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Newsreader', 'Lora', Georgia, Cambria, 'Times New Roman', serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Lora', 'Newsreader', Georgia, serif;
+    --font-readable: 'Lexend', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+.font-serif-book {
+  font-family: var(--font-serif);
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+
+.font-display-editorial {
+  font-family: var(--font-display);
+}
+
+.font-readable-dyslexia {
+  font-family: var(--font-readable);
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 113, 108, 0.45);
+}
+
+/* Reader themes */
+.reader-theme-light {
+  background-color: #FAFAF7;
+  color: #242220;
+}
+.reader-theme-sepia {
+  background-color: #F4EAD4;
+  color: #3E3326;
+}
+.reader-theme-dark {
+  background-color: #1E1E1E;
+  color: #E2DFD8;
+}
+.reader-theme-midnight {
+  background-color: #121214;
+  color: #CBC8C2;
+}
+
+/* Reader drop cap */
+.reader-drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.4em;
+  line-height: 0.8;
+  padding-top: 4px;
+  padding-right: 12px;
+  padding-bottom: 2px;
+  color: inherit;
+  font-weight: 600;
+}
+
